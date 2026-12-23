@@ -1,11 +1,11 @@
 # Texas Tech University - FactBook & Trends Live Quality Center
 ### Exhaustive Multi-Attribute Testing, Fault Detection, and Comparative Quality Engine
- 
+
 A production-grade automated testing suite and live interactive dashboard for **TTU FactBook** (`https://techdata.irs.ttu.edu/Factbook/` and **TTU Trends** (`https://techdata.irs.ttu.edu/Trends/`).
 
 ---
 
-## 🌐 Public Live Dashboard 
+## 🌐 Public Live Dashboard
 
 * **Live Public URL**: **https://ttu-factbook-trends-quality-center.onrender.com**
 * **Local Server URL**: `http://localhost:5050`
@@ -105,3 +105,9 @@ python exhaustive_tester.py
 # Run Live Web Dashboard locally with Public Tunnel
 ./start_public_dashboard.sh
 ```
+
+---
+
+<!-- repo-gardener:start -->
+<sub>Automated hygiene check by **repo-gardener** · Last verified: 2026-12-23 06:23 UTC · Markdown docs audited: 1 · Checks passed: 4/5</sub>
+<!-- repo-gardener:end -->
